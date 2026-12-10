@@ -19,4 +19,5 @@ body {
 #center {
     height: 20%;
     aspect-ratio: 1 / 1;
+    background-color: red;
 }
